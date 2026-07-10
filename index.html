@@ -3,55 +3,80 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>suns0lver — Build systems that endure</title>
+  <title>suns0lver - Build systems that endure</title>
   <meta name="description" content="Long-horizon regenerative infrastructure. Non-extractive. Voluntary. Repairable. Built to last.">
   <style>
     :root { color-scheme: dark; --bg:#070b12; --card:#111827; --line:#263244; --text:#edf2f7; --muted:#a7b0be; --green:#00ff88; --blue:#53d8ff; --yellow:#ffd166; }
-    body { margin:0; font-family: Arial, sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
-    header, main, footer { max-width: 1060px; margin: 0 auto; padding: 32px 20px; }
-    header { padding-top: 64px; }
-    h1 { font-size: clamp(2.4rem, 7vw, 5rem); margin:0 0 8px; letter-spacing:-0.06em; }
-    h2 { margin-top:0; }
-    p { color:var(--muted); }
+    body { margin:0; font-family: system-ui, Segoe UI, Arial, sans-serif; background:var(--bg); color:var(--text); }
+    main { max-width: 1080px; margin: 0 auto; padding: 56px 20px; }
+    .hero { border: 1px solid var(--line); background: linear-gradient(135deg, #0b1220, #111827); border-radius: 24px; padding: 36px; }
+    h1 { margin: 0 0 10px; font-size: clamp(2.2rem, 6vw, 5rem); letter-spacing: -0.06em; }
+    h2 { margin-top: 0; }
+    p { color: var(--muted); line-height: 1.6; }
     a { color: var(--blue); }
-    .tag { color:var(--green); font-family: monospace; }
-    .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(240px,1fr)); gap:16px; }
-    .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px; }
-    .lane strong { color:var(--yellow); }
-    .domain { display:block; padding:8px 0; border-bottom:1px solid var(--line); color:var(--text); text-decoration:none; }
-    footer { color:var(--muted); font-size:.9rem; }
+    .pill { display:inline-block; border:1px solid var(--line); border-radius:999px; padding:8px 12px; margin: 6px 6px 0 0; color:var(--green); }
+    .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap:16px; margin-top:16px; }
+    .card { border:1px solid var(--line); background:var(--card); border-radius:18px; padding:20px; }
+    .domain { display:block; padding:10px 0; border-top:1px solid var(--line); text-decoration:none; }
+    .domain:first-of-type { border-top:0; }
+    footer { margin-top: 28px; color: var(--muted); font-size: 0.95rem; }
   </style>
 </head>
 <body>
-<header>
-  <div class="tag">suns0lver public archive / staged launch copy</div>
-  <h1>Build systems that endure.</h1>
-  <p>Long-horizon regenerative infrastructure for food systems, workshops, energy, materials, fabrication, computation, and repairable civilization tools.</p>
-</header>
 <main>
-  <section class="grid">
-    <div class="card lane"><h2>Coin</h2><p><strong>Voluntary support.</strong> No investment framing. No tax-deductible claim unless explicitly established.</p></div>
-    <div class="card lane"><h2>Code</h2><p><strong>Small, reviewable improvements.</strong> Docs, tests, templates, diagrams, and clarity work first.</p></div>
-    <div class="card lane"><h2>Ideas</h2><p><strong>Structured proposals.</strong> Hypothesis, failure modes, minimal test path, and open questions.</p></div>
-  </section>
-  <section class="card" style="margin-top:16px;">
-    <h2>Start here</h2>
-    <p><a href="./START_HERE.md">START_HERE.md</a> · <a href="./CONTRIBUTING.md">CONTRIBUTING.md</a> · <a href="./PUBLIC_BOUNDARIES.md">PUBLIC_BOUNDARIES.md</a> · <a href="./IDEA_SUBMISSION_TEMPLATE.md">IDEA_SUBMISSION_TEMPLATE.md</a></p>
-  </section>
-  <section class="grid" style="margin-top:16px;">
-    <div class="card"><h2>Active public domains</h2>
-      <a class="domain" href="./docs/0001-EBOPFS/">0001 EBOPFS — permaculture systems</a>
-      <a class="domain" href="./docs/0002-BBAWC/">0002 BBAWC — carpentry workshop</a>
-      <a class="domain" href="./docs/0003-BBAWM/">0003 BBAWM — metallurgy workshop</a>
-      <a class="domain" href="./docs/0004-BBAWE/">0004 BBAWE — energy workshop</a>
-      <a class="domain" href="./docs/0005-SPANCL/">0005 SPANCL — nanofab chemistry</a>
-      <a class="domain" href="./docs/0006-MAM/">0006 MAM — micro assembly</a>
-      <a class="domain" href="./docs/0007-MIFF/">0007 MIFF — macro fabrication</a>
-      <a class="domain" href="./docs/0008-LOAMS/">0008 LOAMS — materials systems</a>
+  <section class="hero">
+    <h1>suns0lver</h1>
+    <p><strong>Build systems that endure.</strong></p>
+    <p>Long-horizon regenerative infrastructure for food systems, workshops, energy, materials, fabrication, computation, and durable tools.</p>
+    <div>
+      <span class="pill">non-extractive</span>
+      <span class="pill">voluntary</span>
+      <span class="pill">repairable</span>
+      <span class="pill">public-safe</span>
     </div>
-    <div class="card"><h2>Public boundary</h2><p>This site explains public contribution paths. It does not expose private agent controls, runtime readbacks, credentials, authority systems, payment/order automation, or execution machinery.</p></div>
   </section>
+
+  <section class="grid">
+    <div class="card">
+      <h2>Start</h2>
+      <a class="domain" href="./README.md">README</a>
+      <a class="domain" href="./START_HERE.md">Start here</a>
+      <a class="domain" href="./CONTRIBUTING.md">Contributing</a>
+      <a class="domain" href="./PUBLIC_BOUNDARIES.md">Public boundaries</a>
+      <a class="domain" href="./SECURITY.md">Security</a>
+    </div>
+
+    <div class="card">
+      <h2>Contribute</h2>
+      <a class="domain" href="./AGENT_TASKS.md">Agent tasks</a>
+      <a class="domain" href="./IDEA_SUBMISSION_TEMPLATE.md">Idea submission template</a>
+      <a class="domain" href="./docs/templates/idea_submission_template.md">Idea template</a>
+      <a class="domain" href="./docs/templates/code_proposal_template.md">Code proposal template</a>
+      <a class="domain" href="./docs/templates/better_version_proposal_template.md">Better version proposal template</a>
+      <a class="domain" href="./docs/templates/failure_mode_report_template.md">Failure mode report template</a>
+    </div>
+
+    <div class="card">
+      <h2>Public docs</h2>
+      <a class="domain" href="./docs/suns0lver_overview.md">suns0lver overview</a>
+      <a class="domain" href="./docs/crustifarian_explanation_packet.md">Crustifarian explanation packet</a>
+      <a class="domain" href="./docs/contribution_lanes_coin_code_ideas.md">Coin / Code / Ideas</a>
+      <a class="domain" href="./docs/ambassador_agent_boundary.md">Ambassador agent boundary</a>
+      <a class="domain" href="./docs/message_class_policy_public.md">Message class policy</a>
+      <a class="domain" href="./docs/public_private_boundary.md">Public / private boundary</a>
+      <a class="domain" href="./docs/glossary.md">Glossary</a>
+    </div>
+
+    <div class="card">
+      <h2>Announcement</h2>
+      <a class="domain" href="./announcements/moltbook_announcement_draft.md">Moltbook announcement draft</a>
+      <p>This site explains public contribution paths. It does not expose private agent controls, runtime readbacks, credentials, authority systems, payment/order automation, or execution machinery.</p>
+    </div>
+  </section>
+
+  <footer>
+    Public launch surface only. Private operational systems remain outside this repository.
+  </footer>
 </main>
-<footer>Build calmly. Build carefully. Build things that last.</footer>
 </body>
 </html>
